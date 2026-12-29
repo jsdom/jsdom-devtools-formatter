@@ -1,4 +1,4 @@
-const findInlineText = require('./findInlineText');
+const findInlineText = require('./findInlineText.js');
 
 describe('findInlineText', () => {
   let element;

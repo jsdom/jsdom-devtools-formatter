@@ -1,4 +1,4 @@
-const body = require("./body");
+const body = require("./body.js");
 
 describe("body", () => {
   it("returns expected JsonML for 1st-level elements", () => {

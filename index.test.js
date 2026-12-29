@@ -1,7 +1,7 @@
-const formatter = require('./index');
-const header = require('./src/header');
-const body = require('./src/body');
-const hasBody = require('./src/hasBody');
+const formatter = require('./index.js');
+const header = require('./src/header.js');
+const body = require('./src/body.js');
+const hasBody = require('./src/hasBody.js');
 
 describe('formatter', () => {
   it('has expected functions', () => {

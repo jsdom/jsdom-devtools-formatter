@@ -1,4 +1,4 @@
-const hasBody = require("./hasBody");
+const hasBody = require("./hasBody.js");
 
 describe("hasBody", () => {
   it('returns true for an element with at least a child element', () => {

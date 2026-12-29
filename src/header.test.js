@@ -1,4 +1,4 @@
-const header = require("./header");
+const header = require("./header.js");
 
 describe("header", () => {
   it("returns null to utilize default formatter for a non-HTML elements", () => {

@@ -1,4 +1,4 @@
-const exampleDomFixture = require('./example-dom-fixture');
+const exampleDomFixture = require('./example-dom-fixture.js');
 
 test("manual", () => {
   document.body.innerHTML = exampleDomFixture;
