@@ -25,7 +25,7 @@ JsonMLElement.prototype = {
   },
 
   createTextChild: function(text) {
-    this._jsonML.push(text + "");
+    this._jsonML.push(String(text));
   },
 
   toJsonML: function() {

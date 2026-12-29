@@ -44,7 +44,7 @@ module.exports = x => {
 
   const closeTagName = el.createChild("span");
   closeTagName.setStyle(styles.tagName);
-  closeTagName.createTextChild("/" + tagName);
+  closeTagName.createTextChild(`/${tagName}`);
 
   el.createTextChild(">");
   return el.toJsonML();
