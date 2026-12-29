@@ -1,5 +1,5 @@
-const isElement = require('./isElement');
-const findInlineText = require('./findInlineText');
+const isElement = require('./isElement.js');
+const findInlineText = require('./findInlineText.js');
 const isTextNode = x => x.nodeType === 3;
 
 module.exports = x => {

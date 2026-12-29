@@ -1,5 +1,5 @@
-const JsonMLElement = require("./JsonMLElement");
-const styles = require("./styles");
+const JsonMLElement = require("./JsonMLElement.js");
+const styles = require("./styles.js");
 
 module.exports = x => {
   var body = new JsonMLElement("ol");

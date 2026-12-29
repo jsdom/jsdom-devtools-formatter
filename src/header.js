@@ -1,7 +1,7 @@
-const JsonMLElement = require('./JsonMLElement');
-const styles = require('./styles');
-const isElement = require('./isElement');
-const findInlineText = require('./findInlineText');
+const JsonMLElement = require('./JsonMLElement.js');
+const styles = require('./styles.js');
+const isElement = require('./isElement.js');
+const findInlineText = require('./findInlineText.js');
 
 module.exports = x => {
   if (!isElement(x)) {

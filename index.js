@@ -1,6 +1,6 @@
-const header = require('./src/header');
-const body = require('./src/body');
-const hasBody = require('./src/hasBody');
+const header = require('./src/header.js');
+const body = require('./src/body.js');
+const hasBody = require('./src/hasBody.js');
 
 const formatter = {
   header,

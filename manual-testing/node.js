@@ -1,6 +1,6 @@
-const exampleDomFixture = require('./example-dom-fixture');
+const exampleDomFixture = require('./example-dom-fixture.js');
 
-const jsdomDevtoolsFormatter = require("../index")
+const jsdomDevtoolsFormatter = require("../index.js")
 jsdomDevtoolsFormatter.install();
 
 const { JSDOM } = require("jsdom");
